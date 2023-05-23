@@ -20,5 +20,5 @@ This creates an NFT that uses the GNUS Token System (https://www.gnus.ai), and t
 
 While you are playing, the GNUS system uses spare cycles of your GPU to generate more GNUS tokens to be used in the game or pay for other NFTs (like user-created levels, etc.)
 
-[Character Bios](Character-Bios)
-
+## Character Bios
+[Character Bios Page](Character-Bios)
