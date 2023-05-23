@@ -20,15 +20,5 @@ This creates an NFT that uses the GNUS Token System (https://www.gnus.ai), and t
 
 While you are playing, the GNUS system uses spare cycles of your GPU to generate more GNUS tokens to be used in the game or pay for other NFTs (like user-created levels, etc.)
 
-# Characters & Bios
+[Character Bios](Character-Bios)
 
-| Character Name/Link | Image |
-| ------ | ------ |
-| [Neo AstroFlare](Neo-Astroflare) | <img src="uploads/b9bad89a3f41c21ff20d630b9e9dd641/new-neo-t-pose.png" width="250"/> |
-| [Orion Pax](Orion-Pax) | <img src="uploads/2eb732ac6a0cf91656357471c58c834e/Screen_Shot_2023-05-16_at_1.11.46_PM.png" width="250"/> |
-| [Veridia Skye](Veridia-Skye) | <img src="uploads/fd89292c8459e267a6947cf6321016d5/Screen_Shot_2023-05-16_at_1.05.13_PM.png" width="250"/> |
-| [Elara Johnson](Elara-Johnson) | <img src="uploads/657908ea404060171d232b0a43ae3014/Screen_Shot_2023-05-16_at_1.11.08_PM.png" width="250"/> |
-| [Proteus Thorne](Proteus-Thorne) | cell |
-| [Commander Thalos Vonn](Commander-Thalos-Vonn) | <img src="uploads/4aacd84353df03ab9ed08603f88032ac/Screen_Shot_2023-05-14_at_4.30.24_PM.png" width="250"/> |
-| [Tiberius Vanguard](Tiberius Vanguard) | cell |
-| [Cyra Cogs](Cyra Cogs) | cell |
