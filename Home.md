@@ -12,7 +12,7 @@ Other alien races are stealing ships and dismantling them for power packs/suppli
 
 You are given non-lethal weapons, Shrink Guns, Freeze Ray, Electrocution Gun, Inter-dimensional transport guns, or others and run through the mothership to recover the stolen piece and the power packs.
 
-<img src="uploads/98807ed6c2407e02df5d1ad866d06d5c/Screen_Shot_2023-04-17_at_4.18.39_PM.png" width="49%"> <img src="uploads/91b4bc5a141a0d617612271b0a58a1cd/Screen_Shot_2023-05-23_at_3.36.35_PM.png" width="49%">
+<img src="uploads/98807ed6c2407e02df5d1ad866d06d5c/Screen_Shot_2023-04-17_at_4.18.39_PM.png" width="47%"> <img src="uploads/91b4bc5a141a0d617612271b0a58a1cd/Screen_Shot_2023-05-23_at_3.36.35_PM.png" width="49%">
 
 You are teleported to their mother ship (a top-down RPG-like look from the pictures). You recover the spaceship pieces and the power packs (using shrink ray), take them to the hangar bay, unshrink them, and use a special device to instantly assemble the parts and fly the ship out of the hangar.
 
