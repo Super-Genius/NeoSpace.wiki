@@ -18,12 +18,13 @@ You are teleported to their mother ship (a top-down RPG-like look from the pictu
 
 ![Screen_Shot_2023-05-25_at_7.45.04_PM](uploads/49b3aafdbb08ae76c549930cd2f96bcd/Screen_Shot_2023-05-25_at_7.45.04_PM.png)
 
-You then go into a SHMUP (like Galaga's old-school arcade game), and after completing the waves, you take the ship back to home base and get Intergalactic (NeoSpace) Tokens.  The congressman also needs a bio, directs the missions, and pays out the Tokens.
-The user can create a mission with sliders and a few random numbers that generate motherships, and the fighter spaceships you can recover.
+You then go into a SHMUP (like Galaga's old-school arcade game), and after completing the waves, you take the ship back to home base and get Intergalactic (NeoSpace) Tokens.  The Commander directs the missions, and pays out the Tokens.
+
+The user can create a mission with sliders and a few random numbers that generate motherships, and the fighter spaceships you can recover, level difficulty, enemy waves and more.
 
 <img src="uploads/7855e335f1b5a360f66a12b730971a63/Screen_Shot_2023-05-25_at_10.35.07_PM.png" width="49.3%" /> <img src="uploads/47292e2e4548580c3a8544fa94c1870c/Screen_Shot_2023-05-25_at_10.35.35_PM.png" width="50%">
 
-This creates an NFT that uses the GNUS Token System (https://www.gnus.ai), and the intergalactic Token can be taken out through GNUS token to ETH/USD or used to buy NFTs from this game or other games.
+This creates an NFT that uses the GNUS Token System (https://www.gnus.ai), and the Intergalactic Token can be taken out through GNUS token to ETH/USD or used to buy NFTs from this game or other games.
 
 While you are playing, the GNUS system uses spare cycles of your GPU to generate more GNUS tokens to be used in the game or pay for other NFTs (like user-created levels, etc.)
 
