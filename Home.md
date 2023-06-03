@@ -28,3 +28,9 @@ This creates an NFT that uses the GNUS Token System (https://www.gnus.ai), and t
 
 While you are playing, the GNUS system uses spare cycles of your GPU to generate more GNUS tokens to be used in the game or pay for other NFTs (like user-created levels, etc.)
 
+## Organic Characters
+
+Here are most of the Organic Characters for the game.  There is also a set of inorganic (i.e. Robots) in the game as well
+
+![Screen Shot 2023-06-02 at 11 21 45 PM](https://github.com/Super-Genius/NeoSpace/assets/1320023/104b52e8-87ac-49cb-ad8d-17259f5ee08b)
+
